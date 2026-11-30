@@ -1,0 +1,27 @@
+{
+  "name": "lifetrail",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/puthichey/lifetrail.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/puthichey/lifetrail/issues"
+  },
+  "homepage": "https://github.com/puthichey/lifetrail#readme",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1181.0",
+    "@aws-sdk/lib-dynamodb": "^3.1181.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
